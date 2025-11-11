@@ -1,0 +1,7 @@
+{
+  "name": "FoodSnap",
+  "description": "FoodSnap is an AI-powered recipe finder. Take a photo of any dish, and get a delicious recipe to make it yourself.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
